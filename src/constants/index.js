@@ -172,7 +172,7 @@ Present full-stack project implementations with a modern tech stack.`,
     subDescription: [
       `Roast My Github is a fun way to roast your GitHub profile. It is a platform that allows you to roast your GitHub profile `
     ],
-    href: "https://github.com/khushalp2004/tribal-assistance",
+    href: "https://roast-my-github.vercel.app/",
     logo: "",
     image: "/assets/projects/Roast.png",
     images:["/assets/projects/Roast.png"],
