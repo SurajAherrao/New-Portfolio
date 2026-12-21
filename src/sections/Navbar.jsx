@@ -64,7 +64,7 @@ function Navigation() {
           initial={{ opacity: 0, y: -100 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
-          href="https://drive.google.com/file/d/1EcmJA6i-AH-z-ayeuXVpR6o3BYFlCWdn/view"
+          href="https://drive.google.com/file/d/13jPKQ_mUdtdqJwKTQ2B_pFriuNs6hOX4/view?usp=sharing"
           target="_blank"
           className="text-white nav-link cursor-pointer "
         >
